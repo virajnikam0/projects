@@ -37,8 +37,18 @@ functionality that project contain
 3. DB
 
 
+
+## project- retro img generator == done
+# Tech-Stack
+1. Backend
+    - c
+  
+
+   
+
+
 ## Adding project 
-- url shortener 
+
 - pixelated img creation
 - music playey
 
