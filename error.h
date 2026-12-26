@@ -1,0 +1,2 @@
+
+void general_error();
